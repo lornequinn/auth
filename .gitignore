@@ -1,0 +1,9 @@
+vendor/
+/node_modules/
+.env
+.phpunit.result.cache
+.phpunit.cache/
+*.cache
+composer.lock
+.claude/
+CLAUDE.md

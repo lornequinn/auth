@@ -1,0 +1,4 @@
+providers:
+  - Livewire\LivewireServiceProvider
+  - Laravel\Fortify\FortifyServiceProvider
+  - LorneQuinn\Auth\AuthServiceProvider

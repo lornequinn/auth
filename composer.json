@@ -1,0 +1,18 @@
+{
+    "name": "lornequinn/auth-monorepo",
+    "description": "Auth packages monorepo (development only)",
+    "type": "project",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "packages/auth"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "lornequinn/auth": "@dev"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
