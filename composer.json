@@ -1,8 +1,9 @@
 {
     "name": "lornequinn/auth",
-    "description": "Fortify-based authentication with Livewire views for Laravel",
+    "description": "ARCHIVED - Fortify-based authentication with Livewire views for Laravel. Superseded by the official Laravel Livewire starter kit (Fortify variant).",
     "type": "library",
     "license": "MIT",
+    "abandoned": true,
     "authors": [
         {
             "name": "Lorne Quinn",
